@@ -1,0 +1,18 @@
+[project]
+name = "digital-pills-explainability-test"
+version = "0.1.0"
+description = "Explainability del churn settimanale con Random Forest + SHAP - prova tecnica Data Scientist"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "matplotlib",
+    "seaborn",
+    "jupyterlab",
+    "ipykernel",
+    "shap>=0.52.0",
+    "plotly>=6.8.0",
+    "ipywidgets>=8.1.8",
+    "anywidget>=0.11.0",
+]
